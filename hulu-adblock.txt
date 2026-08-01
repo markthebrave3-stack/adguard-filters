@@ -1,0 +1,9 @@
+[Adblock Plus 2.0]
+! Title: Hulu ad-request blocking
+! Description: Custom Hulu filter for AdGuard.
+! Last updated: 2026-08-01
+! Hulu ad decisioning / ad-serving requests
+||ads.hulu.com^$domain=hulu.com,important
+||ads-e-darwin.hulu.com^$domain=hulu.com,important
+||ads-e-darwin.hulustream.com^$domain=hulu.com,important
+||ads-v-darwin.hulustream.com^$domain=hulu.com,important
